@@ -37,21 +37,21 @@ jobs:
 
       - name: Pin cards
         uses: stats-organization/github-readme-stats-action@v2
-        with: { card: pin, options: "username=JonathanLStoff&repo=CuProphet&${{ env.STYLE }}", path: profile/pin-CuProphet.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
+        with: { card: pin, options: "username=JonathanLStoff&repo=CuProphet&description_lines_count=2&${{ env.STYLE }}", path: profile/pin-CuProphet.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
       - uses: stats-organization/github-readme-stats-action@v2
-        with: { card: pin, options: "username=JonathanLStoff&repo=atome&${{ env.STYLE }}", path: profile/pin-atome.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
+        with: { card: pin, options: "username=JonathanLStoff&repo=atome&description_lines_count=2&${{ env.STYLE }}", path: profile/pin-atome.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
       - uses: stats-organization/github-readme-stats-action@v2
-        with: { card: pin, options: "username=JonathanLStoff&repo=vtome&${{ env.STYLE }}", path: profile/pin-vtome.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
+        with: { card: pin, options: "username=JonathanLStoff&repo=vtome&description_lines_count=2&${{ env.STYLE }}", path: profile/pin-vtome.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
       - uses: stats-organization/github-readme-stats-action@v2
-        with: { card: pin, options: "username=JonathanLStoff&repo=pfac&${{ env.STYLE }}", path: profile/pin-pfac.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
+        with: { card: pin, options: "username=JonathanLStoff&repo=pfac&description_lines_count=2&${{ env.STYLE }}", path: profile/pin-pfac.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
       - uses: stats-organization/github-readme-stats-action@v2
-        with: { card: pin, options: "username=JonathanLStoff&repo=Dystortion&${{ env.STYLE }}", path: profile/pin-Dystortion.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
+        with: { card: pin, options: "username=JonathanLStoff&repo=Dystortion&description_lines_count=2&${{ env.STYLE }}", path: profile/pin-Dystortion.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
       - uses: stats-organization/github-readme-stats-action@v2
-        with: { card: pin, options: "username=JonathanLStoff&repo=SharkOS&${{ env.STYLE }}", path: profile/pin-SharkOS.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
+        with: { card: pin, options: "username=JonathanLStoff&repo=SharkOS&description_lines_count=2&${{ env.STYLE }}", path: profile/pin-SharkOS.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
       - uses: stats-organization/github-readme-stats-action@v2
-        with: { card: pin, options: "username=JonathanLStoff&repo=ha-device-status&${{ env.STYLE }}", path: profile/pin-ha-device-status.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
+        with: { card: pin, options: "username=JonathanLStoff&repo=ha-device-status&description_lines_count=2&${{ env.STYLE }}", path: profile/pin-ha-device-status.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
       - uses: stats-organization/github-readme-stats-action@v2
-        with: { card: pin, options: "username=JonathanLStoff&repo=wg-frigate-back&${{ env.STYLE }}", path: profile/pin-wg-frigate-back.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
+        with: { card: pin, options: "username=JonathanLStoff&repo=wg-frigate-back&description_lines_count=2&${{ env.STYLE }}", path: profile/pin-wg-frigate-back.svg, token: "${{ secrets.GITHUB_TOKEN }}" }
 
       - name: Contribution snake
         uses: Platane/snk/svg-only@v3

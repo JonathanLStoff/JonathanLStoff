@@ -78,20 +78,20 @@ and Android**. Built spec-first with coding agents. Powered by my own engines,
 </td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/JonathanLStoff/CuProphet"><img src="profile/pin-CuProphet.svg" width="100%" alt="CuProphet" /></a><br/><sub>Meta's Prophet on the GPU: custom CUDA kernels in its Stan backend, plus OpenCL + multithreading in <a href="https://github.com/JonathanLStoff/cmdstanpy_openCL_threaded">CmdStanPy</a>. On PyPI.</sub></td>
-<td width="50%"><a href="https://github.com/JonathanLStoff/atome"><img src="profile/pin-atome.svg" width="100%" alt="atome" /></a><br/><sub>Real-time audio engine: allocation-free callback, lock-free ring buffer, multi-device routing, VST3/AU plugin hosting.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/JonathanLStoff/CuProphet"><img src="profile/pin-CuProphet.svg" width="100%" alt="CuProphet" /></a><br/><sub>Meta's Prophet on the GPU: custom CUDA kernels in its Stan backend, plus OpenCL + multithreading in <a href="https://github.com/JonathanLStoff/cmdstanpy_openCL_threaded">CmdStanPy</a>. On PyPI.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/JonathanLStoff/atome"><img src="profile/pin-atome.svg" width="100%" alt="atome" /></a><br/><sub>Real-time audio engine: allocation-free callback, lock-free ring buffer, multi-device routing, VST3/AU plugin hosting.</sub></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/JonathanLStoff/vtome"><img src="profile/pin-vtome.svg" width="100%" alt="vtome" /></a><br/><sub>wgpu video engine that corner-pins frames with a per-pixel homography for keystone-corrected projection.</sub></td>
-<td width="50%"><a href="https://github.com/JonathanLStoff/pfac"><img src="profile/pin-pfac.svg" width="100%" alt="pfac" /></a><br/><sub>Streaming zip bundler with AES-256 encryption and a backpressure-aware pipeline. On crates.io.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/JonathanLStoff/vtome"><img src="profile/pin-vtome.svg" width="100%" alt="vtome" /></a><br/><sub>wgpu video engine that corner-pins frames with a per-pixel homography for keystone-corrected projection.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/JonathanLStoff/pfac"><img src="profile/pin-pfac.svg" width="100%" alt="pfac" /></a><br/><sub>Streaming zip bundler with AES-256 encryption and a backpressure-aware pipeline. On crates.io.</sub></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/JonathanLStoff/Dystortion"><img src="profile/pin-Dystortion.svg" width="100%" alt="Dystortion" /></a><br/><sub>Distortion audio plugin released as AAX, VST3 and AU for macOS and Windows.</sub></td>
-<td width="50%"><a href="https://github.com/JonathanLStoff/SharkOS"><img src="profile/pin-SharkOS.svg" width="100%" alt="SharkOS" /></a><br/><sub>Android (Tauri, Rust JNI) + ESP32 toolkit for BLE/Wi-Fi scanning, packet capture, IR and NFC.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/JonathanLStoff/Dystortion"><img src="profile/pin-Dystortion.svg" width="100%" alt="Dystortion" /></a><br/><sub>Distortion audio plugin released as AAX, VST3 and AU for macOS and Windows.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/JonathanLStoff/SharkOS"><img src="profile/pin-SharkOS.svg" width="100%" alt="SharkOS" /></a><br/><sub>Android (Tauri, Rust JNI) + ESP32 toolkit for BLE/Wi-Fi scanning, packet capture, IR and NFC.</sub></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/JonathanLStoff/ha-device-status"><img src="profile/pin-ha-device-status.svg" width="100%" alt="ha-device-status" /></a><br/><sub>Home Assistant (HACS) integration: ping / port / MQTT checks on cron schedules, WireGuard via Linux netlink.</sub></td>
-<td width="50%"><a href="https://github.com/JonathanLStoff/wg-frigate-back"><img src="profile/pin-wg-frigate-back.svg" width="100%" alt="wg-frigate-back" /></a><br/><sub>Dockerized Frigate NVR backups tunnelled over WireGuard to SFTP/FTP/SMB.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/JonathanLStoff/ha-device-status"><img src="profile/pin-ha-device-status.svg" width="100%" alt="ha-device-status" /></a><br/><sub>Home Assistant (HACS) integration: ping / port / MQTT checks on cron schedules, WireGuard via Linux netlink.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/JonathanLStoff/wg-frigate-back"><img src="profile/pin-wg-frigate-back.svg" width="100%" alt="wg-frigate-back" /></a><br/><sub>Dockerized Frigate NVR backups tunnelled over WireGuard to SFTP/FTP/SMB.</sub></td>
 </tr>
 </table>
 
