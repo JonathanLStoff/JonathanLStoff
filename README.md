@@ -32,7 +32,7 @@ class JonathanStoff:
 
     backend    = ["Python", "Rust", "Django", "FastAPI", "ASGI", "REST", "microservices", "ETL"]
     cloud      = ["AWS", "Terraform", "Kubernetes", "Docker", "GitLab CI", "GitHub Actions"]
-    frontend   = ["React + TypeScript", "Angular", "Vue", "Tauri"]
+    frontend   = ["React", "TypeScript", "Angular", "Vue", "Tauri"]
     low_level  = ["C++", "CUDA", "OpenCL", "lock-free concurrency", "ESP32 firmware", "BLE GATT"]
     after_dark = "real-time audio, video and lighting engines for live theater"
 ```
